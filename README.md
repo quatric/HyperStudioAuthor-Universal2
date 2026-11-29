@@ -13,3 +13,11 @@ from the translated HyperStudio 5 sources (`src/`) and is brought in line with t
 
 Workflow: `make` builds everything, `tools/delta.py` lists what differs, the differing methods are
 decompiled (`tools/decompile.sh`) and translated like the HyperStudio 5 ones.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
